@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/intro.svg?v=1" width="600" alt="Nikhil Chary Sriramoju: turning ideas into working AI products"></p>
+<p align="center"><img src="assets/intro.svg?v=1" width="600" alt="NIKHIL CHARY SRIRAMOJU: turning ideas into working AI products"></p>
 
 <p align="center"><img src="assets/right-now.svg?v=1" width="600" alt="Building my career, learning web and app development, exploring new technologies"></p>
 
